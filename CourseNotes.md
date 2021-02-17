@@ -32,3 +32,4 @@ Here is a summary of words used in this codelab and what they mean in the contex
 https://kotlinlang.org/docs/classes.html#inheritance
 
 Any class can be the base class of a class hierarchy or a parent of other classes.
+An "abstract" class is a class that cannot be instantiated because it is not fully implemented. You can think of it as a sketch. A sketch incorporates the ideas and plans for something, but not usually enough information to build it. You use a sketch (abstract class) to create a blueprint (class) from which you build the actual object instance.
