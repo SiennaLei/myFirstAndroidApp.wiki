@@ -36,3 +36,5 @@ An "abstract" class is a class that cannot be instantiated because it is not ful
 
 
 Double is a data type, like String and Int; it is used for floating point numbers, that is, numbers that have a decimal point followed by a fractional part, such as 5.8793.)
+
+Note: For the area values, it would be a nicer user experience to only show a couple of decimal places. This is out of scope for this codelab, but you could print the floor area using this: println("Floor area: %.2f".format(floorArea()))
