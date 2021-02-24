@@ -38,3 +38,10 @@ In this codelab you learned how to:
 * Make a property **private**, so it can only be used inside the class.
 * Use the **with** construct to make multiple calls on the same object instance.
 * Import functionality from the **kotlin.math** library
+
+Learn more
+[Inheritance](https://play.kotlinlang.org/byExample/01_introduction/07_Inheritance)
+[Classes and inheritance](https://kotlinlang.org/docs/classes.html)
+[Constructors](https://kotlinlang.org/docs/classes.html#constructors)
+[Inheritance (abstract, open, override, private)](https://khan.github.io/kotlin-for-python-developers/#inheritance)
+[with](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/with.html) (formal definition)
