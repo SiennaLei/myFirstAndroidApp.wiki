@@ -2,7 +2,7 @@
 https://developer.android.com/courses/android-basics-kotlin/course
 
 ***
-# Unit 2: Layouts
+
 > Improve the user interface of your app by learning about layouts, Material Design guidelines, and best practices for UI development.
 ## Get user input in an app: Part 1
 > Create a tip calculator app by building the layout first, then implement the logic to calculate the tip from the user input.
