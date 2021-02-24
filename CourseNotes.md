@@ -38,3 +38,15 @@ An "abstract" class is a class that cannot be instantiated because it is not ful
 Double is a data type, like String and Int; it is used for floating point numbers, that is, numbers that have a decimal point followed by a fractional part, such as 5.8793.)
 
 Note: For the area values, it would be a nicer user experience to only show a couple of decimal places. This is out of scope for this codelab, but you could print the floor area using this: println("Floor area: %.2f".format(floorArea()))
+**Summary**
+In this codelab you learned how to:
+
+* Create a class hierarchy, which is a tree of classes where children inherit functionality from parent classes. Properties and functions are inherited by subclasses.
+* Create an **abstract class** where some functionality is left to be implemented by its subclasses. An abstract class can therefore not be instantiated.
+* Create **subclasses** of an abstract class.
+* Use **override** keyword to override properties and functions in subclasses.
+* Use the **super** keyword to reference functions and properties in the parent class.
+* Make a class **open** so that it can be subclassed.
+* Make a property **private**, so it can only be used inside the class.
+* Use the **with** construct to make multiple calls on the same object instance.
+* Import functionality from the **kotlin.math** library
